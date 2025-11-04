@@ -1,0 +1,16 @@
+[project]
+name = "deepresearch"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.1.0",
+    "langchain>=1.0.3",
+    "langchain-ollama>=1.0.0",
+    "langgraph>=1.0.2",
+    "pydantic>=2.12.3",
+    "python-dotenv>=1.2.1",
+    "rich>=14.2.0",
+    "tavily>=1.0.0",
+]
